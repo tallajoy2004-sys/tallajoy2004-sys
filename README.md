@@ -1,25 +1,20 @@
-# Hi, I'm Joy Talla, PMP 👋
+# hey, i'm joy 👋
 
-**Project & process manager | AI adoption & enablement | Banking and fintech operations**
+ops person by day, builder by night. i like taking messy, annoying processes and making them simple, and lately that means building little AI tools so nobody has to do the boring parts by hand.
 
-I turn messy processes into simple, measurable ones, and I help teams adopt Gen AI tools safely: clear instructions, approved sources, and a human reviewing every output. Five years across banking and fintech operations, commercial insurance, Amazon fulfillment, and my own catering business. Fluent in French and English.
+### 🔭 currently building
+- **Serve Well**: a booking + back-office app for catering. menus, proposals, orders, prep lists, crew schedules, all in one place. built for my own catering business first.
 
-### 🤖 AI work
-- **Gen AI tools for an operations team.** Built 3 Compliance-approved Gemini Gems with standard instructions, approved source documents and required human review. They cleared 20 outdated work instructions in 6 weeks and cut monthly control-test write-ups from 2 days to 1.
-- **AI-assisted documentation.** Used Microsoft Copilot for first drafts of 15 procedures, then tested each with users and corrected it before approval.
-- **AI output review.** I check AI drafts against policy and source documents for errors, missing steps and unsupported claims.
+### 🧪 playing with
+- **custom AI assistants for real work.** at my day job i built a few Gemini Gems for my team's most common requests. the rule: approved sources only, and a human checks every output.
+- **getting AI to write the first draft.** procedures, case notes, write-ups. then i test it, fix it and make it actually right.
+- **poking holes in AI answers.** checking outputs against the source for wrong facts, missing steps and stuff it made up. honestly my favorite part.
 
-### 📈 Process and project highlights
-- Cut time to first funding from 21 days to 14 by redesigning a cross-team funding checklist (Credit, Legal, Banking Ops).
-- Lifted follow-up compliance from 78% to 92% with a 12-KPI Power BI tracker; automated reporting that saves 520+ hours a year.
-- Piloted a one-way pick route at Amazon that took one associate from 24 to 44 units per hour, then led the rollout with process engineering and training teams.
-- Launched a booking and ordering web app for my catering business with a contract developer in 6 two-week sprints; it handles 300+ bookings and orders a month.
+### 🌱 learning right now
+- how to evaluate and train AI models
+- leveling up on Claude, prompt design and small web apps
 
-### 🧰 Tools
-`SQL` `Excel / Power Query` `Power BI` `QuickSight` `Jira` `Confluence` `Gemini` `Microsoft Copilot` `Claude` `AWS` `GitHub Actions` `Docker`
+### ⚡ a little about me
+banking + fintech ops, insurance, Amazon fulfillment, and my own catering company. PMP, Lean Six Sigma. bilingual: english + français 🇫🇷
 
-### 🎓 Credentials
-B.S. Management Information Systems, Penn State (Smeal) · PMP · Lean Six Sigma Green Belt · Google Project Management · CompTIA Security+ · AWS Cloud Practitioner
-
-### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/joytalla1503) · open to AI enablement, AI operations and process/project roles (remote or Phoenix, AZ)
+📫 say hi on [LinkedIn](https://www.linkedin.com/in/joytalla1503)
