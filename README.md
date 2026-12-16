@@ -1,4 +1,4 @@
-# hey, i'm joy 👋
+# Hi! i'm Joy 
 
 penn state alum, cameroonian 🇨🇲, and passionate about all things food and tech. i'm an ops person who's slowly finding my space in tech: building small AI tools, getting into devops, and figuring the rest out as i go lol.
 
